@@ -1,6 +1,10 @@
-運用
+運用・規約
 
+* [プロジェクトについて](https://github.com/igara/syonet/wiki/%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 * [githubについて](https://github.com/igara/syonet/wiki/github%E3%81%AE%E9%81%8B%E7%94%A8%E3%81%A8%E8%AA%AC%E6%98%8E)
+* [コーディング規約](https://github.com/igara/syonet/wiki/%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E8%A6%8F%E7%B4%84)
+* [ディレクトリ構造について](https://github.com/igara/syonet/wiki/%E3%83%87%E3%82%A3%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AA%E6%A7%8B%E9%80%A0%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+* [フローチャートの書き方について](https://github.com/igara/syonet/wiki/%E3%83%95%E3%83%AD%E3%83%BC%E3%83%81%E3%83%A3%E3%83%BC%E3%83%88%E3%81%AE%E6%9B%B8%E3%81%8D%E6%96%B9)
 
 使用しているフレームワーク/ライブラリについて
 
