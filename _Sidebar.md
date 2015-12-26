@@ -15,6 +15,7 @@
 * [AngularJS](https://github.com/igara/syonet/wiki/AngularJS)
 * [Angular2](https://github.com/igara/syonet/wiki/Angular2)
 * [MermaidJS](https://github.com/igara/syonet/wiki/MermaidJS)
+* [gulp](https://github.com/igara/syonet/wiki/gulp)
 
 環境構築
 
