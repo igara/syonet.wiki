@@ -1,7 +1,0 @@
-
-
-
-# アイコンについて
-
-
-http://ionicons.com/
