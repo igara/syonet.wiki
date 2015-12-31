@@ -10,14 +10,14 @@
 使用しているフレームワーク/ライブラリについて
 
 * [Composer](https://github.com/igara/syonet/wiki/Composer)
-* [laravel](https://github.com/igara/syonet/wiki/laravel)
+    * [laravel](https://github.com/igara/syonet/wiki/laravel)
 * [NodeJS](https://github.com/igara/syonet/wiki/NodeJS)
-* [TypeScript](https://github.com/igara/syonet/wiki/TypeScript)
-* [OnsenUI](https://github.com/igara/syonet/wiki/OnsenUI)
-* [AngularJS](https://github.com/igara/syonet/wiki/AngularJS)
-* [Angular2](https://github.com/igara/syonet/wiki/Angular2)
-* [MermaidJS](https://github.com/igara/syonet/wiki/MermaidJS)
-* [gulp](https://github.com/igara/syonet/wiki/gulp)
+    * [TypeScript](https://github.com/igara/syonet/wiki/TypeScript)
+    * [OnsenUI](https://github.com/igara/syonet/wiki/OnsenUI)
+    * [AngularJS](https://github.com/igara/syonet/wiki/AngularJS)
+    * [Angular2](https://github.com/igara/syonet/wiki/Angular2)
+    * [MermaidJS](https://github.com/igara/syonet/wiki/MermaidJS)
+    * [gulp](https://github.com/igara/syonet/wiki/gulp)
 
 使用しているサービス
 
