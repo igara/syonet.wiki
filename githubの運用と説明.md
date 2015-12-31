@@ -1,3 +1,12 @@
+# レポジトリに関して
+
+## git管理対象外と思われるもの
+
+npmライブラリ<br>
+composerライブラリ<br>
+TypeScriptトランスパイル後のJSファイル<br>
+
+
 # issues について
 
 ## labels
