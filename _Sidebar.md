@@ -26,6 +26,7 @@
 * [Let's-Encrypt](https://github.com/igara/syonet/wiki/Let's-Encrypt)
 * [CloudFlare](https://github.com/igara/syonet/wiki/CloudFlare)
 * [SideCI](https://github.com/igara/syonet/wiki/SideCI)
+* [TravisCI](https://github.com/igara/syonet/wiki/Travis-CI)
 
 環境構築
 
