@@ -13,6 +13,7 @@
     * [laravel](https://github.com/igara/syonet/wiki/laravel)
 * [NodeJS](https://github.com/igara/syonet/wiki/NodeJS)
     * [TypeScript](https://github.com/igara/syonet/wiki/TypeScript)
+        * [tsd](https://github.com/igara/syonet/wiki/tsd)
     * [OnsenUI](https://github.com/igara/syonet/wiki/OnsenUI)
     * [AngularJS](https://github.com/igara/syonet/wiki/AngularJS)
     * [Angular2](https://github.com/igara/syonet/wiki/Angular2)
