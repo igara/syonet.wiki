@@ -18,6 +18,8 @@
     * [Angular2](https://github.com/igara/syonet/wiki/Angular2)
     * [MermaidJS](https://github.com/igara/syonet/wiki/MermaidJS)
     * [gulp](https://github.com/igara/syonet/wiki/gulp)
+    * [Vorlon](https://github.com/igara/syonet/wiki/Vorlon)
+    * [marked](https://github.com/igara/syonet/wiki/marked)
 
 使用しているサービス
 
