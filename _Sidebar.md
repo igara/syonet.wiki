@@ -22,6 +22,7 @@
     * [gulp](https://github.com/igara/syonet/wiki/gulp)
     * [Vorlon](https://github.com/igara/syonet/wiki/Vorlon)
     * [marked](https://github.com/igara/syonet/wiki/marked)
+    * [mocha](https://github.com/igara/syonet/wiki/mocha)
 
 使用しているサービス
 
