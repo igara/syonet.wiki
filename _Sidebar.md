@@ -19,6 +19,7 @@
     * [AngularJS](https://github.com/igara/syonet/wiki/AngularJS)
     * [Angular2](https://github.com/igara/syonet/wiki/Angular2)
     * [MermaidJS](https://github.com/igara/syonet/wiki/MermaidJS)
+    * [marked](https://github.com/igara/syonet/wiki/marked)
     * [gulp](https://github.com/igara/syonet/wiki/gulp)
     * [Vorlon](https://github.com/igara/syonet/wiki/Vorlon)
     * [Protractor](https://github.com/igara/syonet/wiki/Protractor)
