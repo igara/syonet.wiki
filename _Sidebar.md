@@ -21,12 +21,12 @@
     * [MermaidJS](https://github.com/igara/syonet/wiki/MermaidJS)
     * [gulp](https://github.com/igara/syonet/wiki/gulp)
     * [Vorlon](https://github.com/igara/syonet/wiki/Vorlon)
-    * [marked](https://github.com/igara/syonet/wiki/marked)
-    * [mocha](https://github.com/igara/syonet/wiki/mocha)
+    * [Protractor](https://github.com/igara/syonet/wiki/Protractor)
 
 使用しているサービス
 
 * [Conoha](https://github.com/igara/syonet/wiki/Conoha-VPS)
+* [お名前.com](https://github.com/igara/syonet/wiki/%E3%81%8A%E5%90%8D%E5%89%8D.com)
 * [Let's-Encrypt](https://github.com/igara/syonet/wiki/Let's-Encrypt)
 * [CloudFlare](https://github.com/igara/syonet/wiki/CloudFlare)
 * [SideCI](https://github.com/igara/syonet/wiki/SideCI)
