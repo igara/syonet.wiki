@@ -22,6 +22,7 @@
     * [gulp](https://github.com/igara/syonet/wiki/gulp)
     * [Vorlon](https://github.com/igara/syonet/wiki/Vorlon)
     * [Protractor](https://github.com/igara/syonet/wiki/Protractor)
+        * [Selenium](https://github.com/igara/syonet/wiki/Selenium)
 
 使用しているサービス
 
