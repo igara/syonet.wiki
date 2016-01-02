@@ -11,3 +11,5 @@ E2Eテストフレームワーク
 ```
 ./node_modules/.bin/protractor protractorconf.js
 ```
+## protractorconf.jsについて
+Protractorによるテストを行うための設定ファイル
