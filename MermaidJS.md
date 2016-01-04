@@ -1,7 +1,9 @@
+JSによるフローチャート作成ツール
+
 URL:http://knsv.github.io/mermaid/<br>
 
 エディターとして <br>
 https://knsv.github.io/mermaid/live_editor/#/edit/
 
 
-フローチャート作成ツール
+# mermaidによるフローチャートの書き方
