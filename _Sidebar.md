@@ -11,6 +11,7 @@
 
 * [Composer](https://github.com/igara/syonet/wiki/Composer)
     * [laravel](https://github.com/igara/syonet/wiki/laravel)
+        * [blade](https://github.com/igara/syonet/wiki/blade)
     * [phpunit](https://github.com/igara/syonet/wiki/phpunit)
     * [Parsedown](https://github.com/igara/syonet/wiki/Parsedown)
 * [NodeJS・npm](https://github.com/igara/syonet/wiki/NodeJS)
