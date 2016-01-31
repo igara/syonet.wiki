@@ -34,8 +34,10 @@
 * [お名前.com](https://github.com/igara/syonet/wiki/%E3%81%8A%E5%90%8D%E5%89%8D.com)
 * [Let's-Encrypt](https://github.com/igara/syonet/wiki/Let's-Encrypt)
 * [Gitter](https://github.com/igara/syonet/wiki/Gitter)
-* [SideCI](https://github.com/igara/syonet/wiki/SideCI)
-* [TravisCI](https://github.com/igara/syonet/wiki/Travis-CI)
+* CI系
+    * [SideCI](https://github.com/igara/syonet/wiki/SideCI)
+    * [TravisCI](https://github.com/igara/syonet/wiki/Travis-CI)
+    * [Coveralls](https://github.com/igara/syonet/wiki/Coveralls)
 
 環境構築
 
