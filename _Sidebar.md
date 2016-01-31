@@ -38,6 +38,7 @@
     * [SideCI](https://github.com/igara/syonet/wiki/SideCI)
     * [TravisCI](https://github.com/igara/syonet/wiki/Travis-CI)
     * [Coveralls](https://github.com/igara/syonet/wiki/Coveralls)
+    * [ScrutinizerCI](https://github.com/igara/syonet/wiki/ScrutinizerCI)
 
 環境構築
 
