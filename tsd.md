@@ -1,6 +1,6 @@
 # tsdは非推奨になりました。
 
-[typing](https://github.com/igara/syonet/wiki/typing/)を使うようにお願い致します。
+[typings](https://github.com/igara/syonet/wiki/typings/)を使うようにお願い致します。
 
 
 
