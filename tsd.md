@@ -1,7 +1,11 @@
-# &color(red) { tsdは非推奨になりました。 }
-https://github.com/igara/syonet/wiki/tsd/[typing](https://github.com/igara/syonet/wiki/typing/)を使うようにお願い致します。
+# tsdは非推奨になりました。
+
+[typing](https://github.com/igara/syonet/wiki/typing/)を使うようにお願い致します。
 
 
+
+
+# tsd使っていた時のメモ
 
 TypeScriptで他のライブラリをインポートする時に必要な型定義ファイル（d.ts）を管理する<br>
 <br>
